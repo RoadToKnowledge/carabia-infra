@@ -21,7 +21,7 @@ spec:
 
       containers:
         - name: carabia-container
-          image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:24664b596bfaa2534f8f833345f91888d6afa9cb
+          image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:32cb513a9af04cb3f17c7ed29e0d98f8affa6f25
           imagePullPolicy: Always
 
           ports:
