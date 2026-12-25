@@ -15,7 +15,7 @@
 #     spec:
 #       containers:
 #       - name: carabia-container
-#         image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:a747e971760bc79aee534af814f7943db7684657
+#         image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:10a6faa42cf47179ccf885aefe99e5385dc16f14
 #         imagePullPolicy: Always
 #         ports:
 #         - containerPort: 80
@@ -55,7 +55,7 @@
 #     spec:
 #       containers:
 #         - name: carabia-container
-#           image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:a747e971760bc79aee534af814f7943db7684657
+#           image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:10a6faa42cf47179ccf885aefe99e5385dc16f14
 #           imagePullPolicy: Always
 #           ports:
 #             - containerPort: 80
@@ -99,7 +99,7 @@ spec:
 
       containers:
         - name: carabia-container
-          image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:a747e971760bc79aee534af814f7943db7684657
+          image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:10a6faa42cf47179ccf885aefe99e5385dc16f14
           imagePullPolicy: Always
 
           ports:
@@ -152,7 +152,7 @@ spec:
 
 #       containers:
 #         - name: carabia-container
-#           image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:a747e971760bc79aee534af814f7943db7684657
+#           image: 836479504031.dkr.ecr.eu-west-1.amazonaws.com/carabia-ecr:10a6faa42cf47179ccf885aefe99e5385dc16f14
 
 #           imagePullPolicy: Always
 
